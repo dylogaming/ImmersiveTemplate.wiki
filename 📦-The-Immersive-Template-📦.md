@@ -1,5 +1,3 @@
-# 📦 The Immersive Template 📦
-
 <details>
   <summary>Change Log</summary>
 
