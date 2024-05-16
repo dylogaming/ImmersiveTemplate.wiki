@@ -1,1 +1,1 @@
-Welcome to the ImmersiveTemplate wiki!
+Welcome to 📦 The Immersive Template 📦 Wiki!
