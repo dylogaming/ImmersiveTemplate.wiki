@@ -1,5 +1,3 @@
-<details>
-  <summary>Integration</summary>
 # Integration
   
 
@@ -34,4 +32,4 @@
 Adjust the transforms as needed if player clips through ground
 
 ![image](https://github.com/dylogaming/ImmersiveTemplate/assets/109330535/a7c77b8a-6ee7-467f-be01-9a4fe36452e4)
-</details>
+
