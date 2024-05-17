@@ -1,5 +1,3 @@
-# Welcome to 📦 The Immersive Template 📦 Wiki!
-
 ![image](https://github.com/dylogaming/ImmersiveTemplate/assets/109330535/61833223-b45a-4bce-95ac-18cdf5dc8979)
 
 
