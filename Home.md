@@ -1,6 +1,6 @@
 # Welcome to 📦 The Immersive Template 📦 Wiki!
 
-![image](https://github.com/dylogaming/ImmersiveTemplate/assets/109330535/f9c5f3a4-7521-4847-838c-ebbbdffb6a42)
+![image](https://github.com/dylogaming/ImmersiveTemplate/assets/109330535/61833223-b45a-4bce-95ac-18cdf5dc8979)
 
 Here you can find all the documentation for this asset
 
